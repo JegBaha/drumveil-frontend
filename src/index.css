@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-red: #FF3333;
+  --color-neon-red-dim: rgba(255, 51, 51, 0.2);
+  --color-neon-red-border: rgba(255, 0, 0, 0.3);
+  --color-dark-bg: #0a0e0f;
+  --color-dark-overlay: rgba(28, 37, 38, 0.8);
+  --color-dark-card: rgba(28, 37, 38, 0.9);
+  --color-metal-gray: #B0B0B0;
+  --color-dark-surface: #1C2526;
+  --font-family-metal: 'Metal Mania', cursive;
+  --font-family-body: 'Montserrat', sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-dark-bg);
+    color: white;
+    font-family: var(--font-family-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    margin: 0;
+    min-height: 100vh;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0a0e0f;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #FF3333;
+    border-radius: 3px;
+  }
+}
+
+@layer utilities {
+  .text-glow-red {
+    text-shadow: 0 0 10px rgba(255, 51, 51, 0.5), 0 0 20px rgba(255, 51, 51, 0.3);
+  }
+  .text-shadow-metal {
+    text-shadow: 4px 4px 8px #B0B0B0;
+  }
+  .box-glow-red {
+    box-shadow: 0 0 15px rgba(255, 51, 51, 0.3), inset 0 0 15px rgba(255, 51, 51, 0.1);
+  }
+  .animate-pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 5px rgba(255, 51, 51, 0.3); }
+  50% { box-shadow: 0 0 20px rgba(255, 51, 51, 0.6); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes zoom-in {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.5s ease-out forwards;
+}
+
+.animate-zoom-in {
+  animation: zoom-in 0.6s ease-out forwards;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.5s ease-out forwards;
+}
