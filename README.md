@@ -1,73 +1,9 @@
-# React + TypeScript + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+<img width="1905" height="914" alt="Desktop 2026-02-07 9-33-07 PM-275" src="https://github.com/user-attachments/assets/8d0db52e-d6ac-4e18-a744-e0c21bfd2537" />
+<img width="1905" height="914" alt="Desktop 2026-02-07 9-33-01 PM-207" src="https://github.com/user-attachments/assets/967d8e0d-e85e-4368-aeae-154b9f012471" />
+<img width="1905" height="914" alt="Desktop 2026-02-07 9-32-58 PM-321" src="https://github.com/user-attachments/assets/ad3ed190-c512-404e-8b90-88784564f0a0" />
+<img width="1905" height="914" alt="Desktop 2026-02-07 9-32-55 PM-552" src="https://github.com/user-attachments/assets/848302cc-3ed4-4acd-ace7-68ca51277a97" />
+<img width="1905" height="914" alt="Desktop 2026-02-07 9-32-53 PM-766" src="https://github.com/user-attachments/assets/375f9365-dacc-4f75-92e3-3e94295d6dc5" />
+<img width="1905" height="913" alt="Desktop 2026-02-07 9-32-45 PM-614" src="https://github.com/user-attachments/assets/fdc898cd-0b32-4a0e-b12a-ea87fabe7c02" />
+<img width="1905" height="913" alt="Desktop 2026-02-07 9-32-40 PM-935" src="https://github.com/user-attachments/assets/c8459933-dcf4-4b5d-b40f-79c0a1d849d0" />
+<img width="1905" height="913" alt="Desktop 2026-02-07 9-32-34 PM-459" src="https://github.com/user-attachments/assets/cf019964-843f-4f9f-b4ca-3d3d2517f23e" />
+<img width="1905" height="914" alt="Desktop 2026-02-07 9-33-20 PM-13" src="https://github.com/user-attachments/assets/7ebacaf0-0ff0-4a47-a939-2c4b32c41c3d" />
